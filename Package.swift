@@ -23,7 +23,7 @@ let __LIBRETRO__ = "0"
 // a stub; its object code comes from BlissEngine.
 let environment = ProcessInfo.processInfo.environment
 let engineOnly = environment["PV_BLISS_BUILD_ENGINE"] == "1"
-let engineRelease: (tag: String, checksum: String)? = ("engine-1.0.0", "ee4c4099b6ec2da48f8dc332d8a6203894a0e124b89462ba056b288a243b93ca")
+let engineRelease: (tag: String, checksum: String)? = ("engine-1.0.1", "09ac76413131d7d996ef42b7c722377cf93804942fe98502946dde88eaa16db5")
 let engineMode = environment["PV_BLISS_USE_BINARY"] ?? (engineRelease == nil ? "0" : "release")
 
 let binaryEngine: Target?
