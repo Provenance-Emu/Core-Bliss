@@ -174,7 +174,7 @@ let blissTarget = Target.target(
 
 @MainActor func enginePackage() -> Package { Package(
     name: "BlissEngine",
-    platforms: [.iOS(.v17), .tvOS(.v17)],
+    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v14), .visionOS(.v1)],
     products: [.library(name: "BlissEngine", type: .static, targets: [blissTarget.name])],
     targets: [blissTarget],
     cLanguageStandard: .gnu99,
