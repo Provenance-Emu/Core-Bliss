@@ -577,6 +577,11 @@
 				B312F91D292B0D1700286CFE /* PBXTargetDependency */,
 			);
 			name = PVBliss;
+			packageProductDependencies = (
+				B30E98FC2C6EF16E00C1431E /* PVSupport */,
+				B30E9B242C6FD23700C1431E /* PVCoreBridge */,
+				B30E9B212C6FD22C00C1431E /* PVEmulatorCore */,
+			);
 			productName = PVBliss;
 			productReference = B367037D2896357300F75595 /* PVBliss.framework */;
 			productType = "com.apple.product-type.framework";
