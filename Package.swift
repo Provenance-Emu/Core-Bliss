@@ -87,14 +87,13 @@ let blissTarget = Target.target(
     dependencies: [
         .package(path: "../../PVCoreBridge"),
         .package(path: "../../PVCoreObjCBridge"),
-        .package(path: "../../PVPlists"),
+        .package(url: "https://github.com/Provenance-Emu/PVPlists.git", exact: "1.0.0"),
         .package(path: "../../PVEmulatorCore"),
         .package(path: "../../PVSupport"),
         .package(path: "../../PVAudio"),
         .package(url: "https://github.com/Provenance-Emu/PVLogging.git", .upToNextMinor(from: "1.0.1")),
         .package(path: "../../PVObjCUtils"),
         .package(name: "PVPrimitives", path: "../../PVPrimitives/"),
-        .package(name: "PVNetplay", path: "../../PVNetplay"),
 
         .package(url: "https://github.com/Provenance-Emu/SwiftGenPlugin.git", from: "1.1.3"),
     ],
