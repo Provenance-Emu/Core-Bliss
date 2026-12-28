@@ -67,7 +67,7 @@ let blissTarget = Target.target(
         .iOS(.v17),
         .tvOS(.v17),
         .watchOS(.v9),
-        .macOS(.v11),
+        .macOS(.v14),
         .macCatalyst(.v17),
         .visionOS(.v1)
     ],
@@ -167,7 +167,7 @@ let blissTarget = Target.target(
 
 @MainActor func enginePackage() -> Package { Package(
     name: "BlissEngine",
-    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v11), .visionOS(.v1)],
+    platforms: [.iOS(.v17), .tvOS(.v17), .macCatalyst(.v17), .macOS(.v14), .visionOS(.v1)],
     products: [.library(name: "BlissEngine", type: .static, targets: [blissTarget.name])],
     targets: [blissTarget],
     cLanguageStandard: .gnu99,
